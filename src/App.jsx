@@ -246,6 +246,7 @@ function Site() {
               <li><a href={WA_LINK} target="_blank" rel="noreferrer" style={{ fontSize: '15px', color: 'rgba(233,240,250,.78)', textDecoration: 'none' }}>{PHONE}</a></li>
               <li><a href={`mailto:${EMAIL}`} style={{ fontSize: '15px', color: 'rgba(233,240,250,.78)', textDecoration: 'none' }}>{EMAIL}</a></li>
               <li style={{ fontFamily: "'Space Mono', monospace", fontSize: '12px', color: 'rgba(233,240,250,.5)', marginTop: '6px', letterSpacing: '1px' }}>Pernambuco · Brasil</li>
+              <li style={{ fontSize: '14px', color: 'rgba(233,240,250,.78)', lineHeight: 1.6 }}>Rua Manoel Caldas de Araujo, 71, Centro, Abreu e Lima - PE, CEP 53.510-170</li>
             </ul>
           </div>
         </div>
